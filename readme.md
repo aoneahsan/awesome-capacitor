@@ -343,6 +343,7 @@ Independents plugins are listed here.
 - [Apple Maps](https://github.com/katamaengineering/capacitor-plugin-apple-maps) - Native MapKit maps with markers, overlays, clustering, and camera controls. iOS only.
 - [Apple Pay](https://github.com/fresha/capacitor-plugin-applepay) - Get Apple Pay payments in your app.
 - [App Tracking Transparency](https://github.com/mahnuh/capacitor-plugin-app-tracking-transparency) - Request user authorization to access app-related data for tracking the user or the device. iOS only.
+- [Auth Manager](https://github.com/aoneahsan/capacitor-auth-manager) - Firebase-agnostic native and web Google sign-in that returns idToken and accessToken, for React, Vue, Angular and vanilla JS.
 
 - [Brother Print](https://github.com/rdlabo-team/capacitor-brotherprint) - A native Brother Print SDK implementation for iOS & Android. 
 - [Biometric](https://github.com/epicshaggy/capacitor-native-biometric) - Use biometrics confirm device owner presence or authenticate users.
